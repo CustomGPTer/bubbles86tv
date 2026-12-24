@@ -1,7 +1,7 @@
-Bubbles '86 TV 1.0.3: games that wait for you, and a TV that knows you again.
+Bubbles '86 TV 1.0.4: the TV remote works on more TVs.
 
-- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the game waits until you carry on.
-- **The TV knows you again.** If its address changes, your phone asks whether you've played before and gives you back your seat, scores and records.
+- The TV remote now works on TVs that list their own remote as a game controller. On those, OK jumped instead of blowing a bubble, and Up did nothing.
+- Game controllers still work, and the remote and a controller can each have a hero.
 
 Everything saved on the TV stays when you update.
 
