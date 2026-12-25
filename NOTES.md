@@ -1,7 +1,6 @@
-Bubbles '86 TV 1.0.4: the TV remote works on more TVs.
+Bubbles '86 TV 1.0.5: phones stay awake during a game.
 
-- The TV remote now works on TVs that list their own remote as a game controller. On those, OK jumped instead of blowing a bubble, and Up did nothing.
-- Game controllers still work, and the remote and a controller can each have a hero.
+- **Phones stay awake.** A phone's screen used to turn off in the middle of a game if you didn't touch it. It now stays on while you're in the game, and goes to sleep as usual once the TV is off.
 
 Everything saved on the TV stays when you update.
 
